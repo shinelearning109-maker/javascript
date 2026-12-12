@@ -6,7 +6,7 @@
 
 body{
     background: #eaeaea;
-    overflow: hide;
+    overflow: hidden;
 }
 
 .container{
@@ -56,9 +56,13 @@ body{
     left: calc(50% + 440px);
 }
 
-/*here n = 0, 1, 2, 3,...*/
-.slide .item:nth-child(n + 6){
+.slide .item:nth-child(6){
     left: calc(50% + 660px);
+}
+
+/*here n = 0, 1, 2, 3,...*/
+.slide .item:nth-child(n + 7){
+    left: calc(50% + 880px);
     opacity: 0;
 }
 
@@ -74,7 +78,7 @@ body{
     display: none;
 }
 
-.slide .item.item:nth-child(2) .content{
+.slide .item:nth-child(2) .content{
     display: block;
 }
 
